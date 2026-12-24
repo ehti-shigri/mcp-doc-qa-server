@@ -1,0 +1,4 @@
+The Model Context Protocol (MCP) is an open standard that lets AI applications
+connect to external tools and data through MCP servers. A server exposes tools,
+resources, and prompts; clients such as Claude or Cursor discover and call them.
+This makes integrations reusable across models instead of rebuilding them per app.

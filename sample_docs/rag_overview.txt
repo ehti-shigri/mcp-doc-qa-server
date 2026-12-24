@@ -1,0 +1,5 @@
+Retrieval Augmented Generation (RAG) combines a retriever with a language model.
+Documents are chunked, embedded into vectors, and stored in an index such as FAISS.
+At query time the most relevant chunks are retrieved and passed as context so answers
+stay grounded in source material with citations. Hybrid search mixes BM25 keyword
+matching with dense embeddings, often fused with reciprocal rank fusion.
