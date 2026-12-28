@@ -1,5 +1,7 @@
 # MCP Document QA Server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/ehti-shigri-mcp-doc-qa-server-4sjptk?v=3a2c1ed5beb0bd9be00b8ff9914e4356)](https://m8ven.ai/mcp/ehti-shigri/mcp-doc-qa-server-4sjptk?s=readme)
+
 A small [Model Context Protocol](https://modelcontextprotocol.io) server that exposes
 document search as tools any MCP client (Claude Desktop, Cursor, etc.) can call.
 Built as proof-of-work for AI automation / agent roles: MCP tools + retrieval.
